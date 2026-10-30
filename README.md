@@ -9,7 +9,10 @@ retrieves and installs binary packages from
 censorable sources, like Github.
 
 Of course the name 'fur' carries other meanings
-as well, given the Ur is the DogeOS application store.
+as well, given the Ur is the
+[DogeOS](
+  https://github.com/themartiancompany/dogeos)
+application store.
 
 I suppose nobody should explain how a fur relates
 to a Doge, no?
@@ -18,7 +21,10 @@ to a Doge, no?
 
 Each branch on this repository represents a software
 package. Packages are currently provided for the desktop
-and mobile Life and DogeOS bases.
+and mobile
+[Life](
+  https://github.com/themartiancompany/life-ur)
+and DogeOS bases.
 
 If you want a binary package for a new software to
 be added to this specific instance of the fur,
